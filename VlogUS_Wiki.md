@@ -1,6 +1,11 @@
 # VlogUS
 VlogUS est un projet open-source dédié au développement d'un robot delta capable de suivre les visages en temps réel grâce à un flux vidéo. Conçu par une équipe de la 69ᵉ promotion en S4, ce wiki documente en détail toutes les étapes nécessaires à sa reproduction, tant sur le plan mécanique que logiciel. Amusez-vous bien !
 
+## Choix de license
+Étant donné que notre projet est en open source, nous avons choisi la licence MIT pour sa grande permissivité et sa simplicité. Cette licence offre aux utilisateurs la liberté de modifier, distribuer, exploiter commercialement ou utiliser notre projet de manière privée selon leurs besoins. Cependant, nous n’offrons aucune garantie quant aux conséquences de son utilisation, et les utilisateurs ne peuvent pas nous tenir responsables en cas de préjudice ou de tout autre problème.
+
+Pour une explication détaillée de la licence, consultez le fichier <a href="https://github.com/vlogUS-s4/VlogUS/blob/6931332fda4a6c505643b6eea43d4c3afb28ba90/LICENSE">LICENSE</a>.
+
 ## Liste du matériel
 
 <table>
