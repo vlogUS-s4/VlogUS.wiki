@@ -122,7 +122,8 @@ VlogUS est un projet open-source dédié au développement d'un robot delta capa
 
 </table>
 
-## Liste du matériel
+## Liste des pièces à imprimer
+Les pièces suivantes peuvent être imprimées en 3D pour minimiser la masse du robot.
 
 <table>
   <tr>
