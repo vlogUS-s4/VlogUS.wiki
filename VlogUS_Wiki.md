@@ -122,5 +122,92 @@ VlogUS est un projet open-source dédié au développement d'un robot delta capa
 
 </table>
 
+## Liste du matériel
 
+<table>
+  <tr>
+    <th>Pièce</th>
+    <th>Lien</th>
+    <th>Quantité</th>
+  </tr>
+
+  <tr>
+    <td>Boite pour électronique</td>
+    <td><a href="https://github.com/vlogUS-s4/VlogUS/blob/6931332fda4a6c505643b6eea43d4c3afb28ba90/CAD/ELEC%20-%20Boite_Elec.step">Lien</a></td>
+    <td>1</td>
+  </tr>
+
+  <tr>
+    <td>Plaque arrière du support de caméra</td>
+    <td><a href="https://github.com/vlogUS-s4/VlogUS/blob/6931332fda4a6c505643b6eea43d4c3afb28ba90/CAD/CAM%20-%20BackPlate.step">Lien</a></td>
+    <td>1</td>
+  </tr>
+
+  <tr>
+    <td>Plaque arrière du support de caméra</td>
+    <td><a href="https://github.com/vlogUS-s4/VlogUS/blob/6931332fda4a6c505643b6eea43d4c3afb28ba90/CAD/CAM%20-%20BackPlate.step">Lien</a></td>
+    <td>1</td>
+  </tr>
+
+  <tr>
+    <td>Plaque avant du support de caméra</td>
+    <td><a href="https://github.com/vlogUS-s4/VlogUS/blob/6931332fda4a6c505643b6eea43d4c3afb28ba90/CAD/CAM%20-%20FrontPlate.step">Lien</a></td>
+    <td>1</td>
+  </tr>
+
+  <tr>
+    <td>Engrenage #1 pour support de caméra</td>
+    <td><a href="https://github.com/vlogUS-s4/VlogUS/blob/6931332fda4a6c505643b6eea43d4c3afb28ba90/CAD/CAM%20-%20CellGear1.step">Lien</a></td>
+    <td>1</td>
+  </tr>
+
+  <tr>
+    <td>Engrenage #2 pour support de caméra</td>
+    <td><a href="https://github.com/vlogUS-s4/VlogUS/blob/6931332fda4a6c505643b6eea43d4c3afb28ba90/CAD/CAM%20-%20CellGear2.step">Lien</a></td>
+    <td>1</td>
+  </tr>
+
+  <tr>
+    <td>Monture pour celullaire</td>
+    <td><a href="https://github.com/vlogUS-s4/VlogUS/blob/6931332fda4a6c505643b6eea43d4c3afb28ba90/CAD/CAM%20-%20CellMount.step">Lien</a></td>
+    <td>1</td>
+  </tr>
+
+  <tr>
+    <td>Monture pour celullaire</td>
+    <td><a href="https://github.com/vlogUS-s4/VlogUS/blob/6931332fda4a6c505643b6eea43d4c3afb28ba90/CAD/CAM%20-%20CellMount.step">Lien</a></td>
+    <td>1</td>
+  </tr>
+
+  <tr>
+    <td>Base du robot</td>
+    <td><a href="https://github.com/vlogUS-s4/VlogUS/blob/6931332fda4a6c505643b6eea43d4c3afb28ba90/CAD/FRM%20-%20Base.step">Lien</a></td>
+    <td>1</td>
+  </tr>
+
+  <tr>
+    <td>Stand</td>
+    <td><a href="https://github.com/vlogUS-s4/VlogUS/blob/6931332fda4a6c505643b6eea43d4c3afb28ba90/CAD/FRM%20-%20Stand.step">Lien</a></td>
+    <td>1</td>
+  </tr>
+
+  <tr>
+    <td>EOAT</td>
+    <td><a href="https://github.com/vlogUS-s4/VlogUS/blob/6931332fda4a6c505643b6eea43d4c3afb28ba90/CAD/FRM%20-%20TCP.step">Lien</a></td>
+    <td>1</td>
+  </tr>
+
+  <tr>
+    <td>Support moteurs</td>
+    <td><a href="https://github.com/vlogUS-s4/VlogUS/blob/6931332fda4a6c505643b6eea43d4c3afb28ba90/CAD/FRM%20-%20Support%20moteur.step">Lien</a></td>
+    <td>3</td>
+  </tr>
+
+  <tr>
+    <td>Biceps</td>
+    <td><a href="https://github.com/vlogUS-s4/VlogUS/blob/6931332fda4a6c505643b6eea43d4c3afb28ba90/CAD/FRM%20-%20Biceps.step">Lien</a></td>
+    <td>3</td>
+  </tr>
+
+</table>
 
