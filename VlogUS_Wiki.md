@@ -235,12 +235,48 @@ Les pièces suivantes sont imprimées en 3D afin de minimiser la masse du robot.
 ## 4.1. Mécanique
 L'assemblage mécanique du robot peut se faire en quatre (4) parties. Pour voir l'assemblage final, cliquez <a href="https://cad.onshape.com/documents/75894daee8d1331d3fe6ba22/w/f7bc529735257cf97db7f0ba/e/77d0bcf8d3ab793f62f99525">ici</a>. Sinon, les vues suivantes pourront être utiles :
 
-Vue 1 - Boite pour électronique et piedestal
+
+Vue 1 - Boite pour électronique et piédestal:
+
+La boite électrique est tenue au piédestal avec 4 vis Socket head M5x20 ainsi que 4 écrous M5.
+
 <p align="center">
   <img src="https://github.com/vlogUS-s4/VlogUS/blob/80b49ce7ee0293fb9efde2df5e68a6883bb53059/Images/Exploded_view_elec.png" alt="Description" width="500">
 </p>
 
 Vue 2 - Base et supports moteurs
+
+La base circulaire du robot est fixée au piédestal avec 4 vis à tête plate M5x20. Quatre (4) inserts sont dans dans le piédestal. Les supports à moteur sont tenus à la base circulaire avec 6 vis à tête plate M4x16. Dans les 2 trous des supports, mettre des inserts M4.
+
 <p align="center">
   <img src="https://github.com/vlogUS-s4/VlogUS/blob/80b49ce7ee0293fb9efde2df5e68a6883bb53059/Images/Exploded_view_base_support.png" alt="Description" width="500">
 </p>
+
+Vue 3 - Moteurs, biceps et tiges
+
+Les moteurs sont tenus avec 4 vis M2.5x20 aux supports. Les deux trous au bout du biceps permettent de mettre des inserts M5 afin de pouvoir y visser les joints à rotule. Les tiges filetées se vissent dans les côtés femelles des joints à rotules. Les biceps sont tenus sur les moteurs à l'aide de 4 vis M2x20. 
+
+<p align="center">
+  <img src="https://github.com/vlogUS-s4/VlogUS/blob/80b49ce7ee0293fb9efde2df5e68a6883bb53059/Images/Exploded_view_bicep_motor.png" alt="Description" width="500">
+</p>
+
+Vue 4 - Support à caméra
+
+*ajouter quand Jp a fini.*
+
+<p align="center">
+  <img src="https://github.com/vlogUS-s4/VlogUS/blob/80b49ce7ee0293fb9efde2df5e68a6883bb53059/Images/Exploded_View_top.png" alt="Description" width="500">
+</p>
+
+# Améliorations proposées pour VlogUS
+
+## Côté mécanique
+- **Zone atteignable de l’effecteur** : Allonger les biceps et avant-bras pour suivre des mouvements plus éloignés et éviter de sortir du cadre caméra.  
+  - Nécessite d’augmenter la hauteur de la base pour éviter que les bras touchent la table.
+- **Équilibrage de l’effecteur** : Optimiser la position du support caméra pour contrebalancer le moteur pas à pas, assurant une caméra horizontale (non inclinée).
+- **Renfort de la base** : Ajouter des renforts à la boîte électronique (trou des fils) pour éviter la déformation lors de mouvements rapides.
+
+## Côté informatique
+- **Fluidité et précision des mouvements** : Réduire les saccades pour améliorer la qualité vidéo.  
+  - Problème : Le Raspberry Pi manque de puissance pour analyser les images et gérer les tâches simultanément.
+  - Solution : Passer à un micro-ordinateur plus performant, comme le **Jetson Nano**.
