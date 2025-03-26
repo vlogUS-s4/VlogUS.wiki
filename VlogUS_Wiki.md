@@ -1,12 +1,12 @@
 # VlogUS
 VlogUS est un projet open-source dédié au développement d'un robot delta capable de suivre les visages en temps réel grâce à un flux vidéo. Conçu par une équipe de la 69ᵉ promotion en S4, ce wiki documente en détail toutes les étapes nécessaires à sa reproduction, tant sur le plan mécanique que logiciel. Amusez-vous bien !
 
-## 1. Choix de license
+# 1. Choix de license
 Étant donné que notre projet est en open source, nous avons choisi la licence MIT pour sa grande permissivité et sa simplicité. Cette licence offre aux utilisateurs la liberté de modifier, distribuer, exploiter commercialement ou utiliser notre projet de manière privée selon leurs besoins. Cependant, nous n’offrons aucune garantie quant aux conséquences de son utilisation, et les utilisateurs ne peuvent pas nous tenir responsables en cas de préjudice ou de tout autre problème.
 
 Pour une explication détaillée de la licence, consultez le fichier <a href="https://github.com/vlogUS-s4/VlogUS/blob/6931332fda4a6c505643b6eea43d4c3afb28ba90/LICENSE">LICENSE</a>.
 
-## 2. Liste du matériel
+# 2. Liste du matériel
 
 <table>
   <tr>
@@ -231,4 +231,16 @@ Les pièces suivantes sont imprimées en 3D afin de minimiser la masse du robot.
 
 </table>
 
-## 4. Assemblage
+# 4. Assemblage
+## 4.1. Mécanique
+L'assemblage mécanique du robot peut se faire en quatre (4) parties. Pour voir l'assemblage final, cliquez <a href="https://cad.onshape.com/documents/75894daee8d1331d3fe6ba22/w/f7bc529735257cf97db7f0ba/e/77d0bcf8d3ab793f62f99525">ici</a>. Sinon, les vues suivantes pourront être utiles :
+
+Vue 1 - Boite pour électronique et piedestal
+<p align="center">
+  <img src="https://github.com/vlogUS-s4/VlogUS/blob/80b49ce7ee0293fb9efde2df5e68a6883bb53059/Images/Exploded_view_elec.png" alt="Description" width="500">
+</p>
+
+Vue 2 - Base et supports moteurs
+<p align="center">
+  <img src="https://github.com/vlogUS-s4/VlogUS/blob/80b49ce7ee0293fb9efde2df5e68a6883bb53059/Images/Exploded_view_base_support.png" alt="Description" width="500">
+</p>
