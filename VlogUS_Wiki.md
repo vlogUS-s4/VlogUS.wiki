@@ -64,7 +64,7 @@ Pour une explication détaillée de la licence, consultez le fichier <a href="ht
     <td>M4x16 Vis Socket Head</td>
     <td>0.41$</td>
     <td><a href="https://canadabolts.ca/products/metric-socket-head-cap-full-thread-black-oxide-steel-12-9-m4?variant=45728667435232">Lien</a></td>
-    <td>4</td>
+    <td>6</td>
   </tr>
 
   <tr>
