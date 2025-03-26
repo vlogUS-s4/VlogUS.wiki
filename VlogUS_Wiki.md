@@ -47,6 +47,27 @@ Pour une explication détaillée de la licence, consultez le fichier <a href="ht
   </tr>
 
   <tr>
+    <td>M5x20 tête plate</td>
+    <td>0.83$</td>
+    <td><a href="https://canadabolts.ca/products/metric-machine-screws-phillips-flat-head-stainless-steel-m5?variant=44790935716064">Lien</a></td>
+    <td>4</td>
+  </tr>
+
+  <tr>
+    <td>M2x10 Vis Socket Head</td>
+    <td>0.55$</td>
+    <td><a href="https://canadabolts.ca/products/metric-socket-head-cap-head-cap-full-thread-stainless-steel-m2?variant=44785780588768">Lien</a></td>
+    <td>4</td>
+  </tr>
+
+  <tr>
+    <td>M2x20 Vis Pan Head</td>
+    <td>0.60$</td>
+    <td><a href="https://canadabolts.ca/products/metric-machine-screws-phillips-pan-head-stainless-steel-m2?variant=44790476374240">Lien</a></td>
+    <td>12</td>
+  </tr>
+
+  <tr>
     <td>M4x16 tête plate</td>
     <td>0.66$</td>
     <td><a href="https://canadabolts.ca/products/metric-machine-screws-phillips-flat-head-stainless-steel-m4?variant=44785627529440">Lien</a></td>
@@ -57,13 +78,6 @@ Pour une explication détaillée de la licence, consultez le fichier <a href="ht
     <td>M4x16 Vis Socket Head</td>
     <td>0.41$</td>
     <td><a href="https://canadabolts.ca/products/metric-socket-head-cap-full-thread-black-oxide-steel-12-9-m4?variant=45728667435232">Lien</a></td>
-    <td>4</td>
-  </tr>
-
-  <tr>
-    <td>M5x20 tête plate</td>
-    <td>0.83$</td>
-    <td><a href="https://canadabolts.ca/products/metric-machine-screws-phillips-flat-head-stainless-steel-m5?variant=44790935716064">Lien</a></td>
     <td>4</td>
   </tr>
 
@@ -123,13 +137,6 @@ Pour une explication détaillée de la licence, consultez le fichier <a href="ht
     <td>15.99$</td>
     <td><a href="https://www.amazon.ca/-/fr/dp/B09LGVJ9DJ?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1">Lien</a></td>
     <td>6</td>
-  </tr>
-
-  <tr>
-    <td>M2 Vis Pan Head</td>
-    <td>0.60$</td>
-    <td><a href="https://canadabolts.ca/products/metric-machine-screws-phillips-pan-head-stainless-steel-m2?variant=44790476374240">Lien</a></td>
-    <td>12</td>
   </tr>
 
 </table>
