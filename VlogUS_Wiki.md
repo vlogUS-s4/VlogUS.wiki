@@ -99,7 +99,7 @@ Pour une explication détaillée de la licence, consultez le fichier <a href="ht
     <td>Inserts M4</td>
     <td>14.99$</td>
     <td><a href="https://www.amazon.ca/-/fr/dinsertion-thermique-composants-dimpression-plastique/dp/B0D477DN3M/ref=sr_1_5?__mk_fr_CA=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=GRR1GIESUAH3&dib=eyJ2IjoiMSJ9.2xDjn_3tJrC7G4XProFNH3m4DSHTvfFsZmVL1auwstn-1mHuYSU7Faaa1qymNK5elBN6-q86s00RmqEl0G0a0NlWd-IcGXFdFeqnsHcTIreikChfIT7rwsfZvZAVK8Aj2whT_-RHgvlTpup8MF497HN72LpoaJAIVCTgQSWyRx9DjivflB_lf4RiqR0QWSeYLhwxC8h5iAEQT-YuoQBd4BsW2Q3AaOzmJYf128N93jtzlzXAaCArhAT1E7CaKdwqaKvOhNb9aUyP-V4zOhr2KwfMQ8rtxF9Jd8z8EmDojCjqBDDaUTpEHm0X0crS9UEBTpOy02aI1j3Enj-sZrHuxSeyP_U990XlhvbxejX_ZA4.47vz2sq0iknIA-ea7cRmw9im2prCf4XgXZRBVUlTDIg&dib_tag=se&keywords=insert%2Bm4&qid=1742407095&s=industrial&sprefix=insert%2Bm4%2Cindustrial%2C86&sr=1-5&th=1">Lien</a></td>
-    <td>10</td>
+    <td>10****</td>
   </tr>
 
   <!-- Group 3: Raspberry Pi et Accessoires -->
