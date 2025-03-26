@@ -92,7 +92,7 @@ Pour une explication détaillée de la licence, consultez le fichier <a href="ht
     <td>Inserts M5</td>
     <td>11.49$</td>
     <td><a href="https://shorturl.at/JvP7u">Lien</a></td>
-    <td>10</td>
+    <td>16</td>
   </tr>
 
   <tr>
