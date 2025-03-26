@@ -54,20 +54,6 @@ Pour une explication détaillée de la licence, consultez le fichier <a href="ht
   </tr>
 
   <tr>
-    <td>M2x10 Vis Socket Head</td>
-    <td>0.55$</td>
-    <td><a href="https://canadabolts.ca/products/metric-socket-head-cap-head-cap-full-thread-stainless-steel-m2?variant=44785780588768">Lien</a></td>
-    <td>4</td>
-  </tr>
-
-  <tr>
-    <td>M2x20 Vis Pan Head</td>
-    <td>0.60$</td>
-    <td><a href="https://canadabolts.ca/products/metric-machine-screws-phillips-pan-head-stainless-steel-m2?variant=44790476374240">Lien</a></td>
-    <td>12</td>
-  </tr>
-
-  <tr>
     <td>M4x16 tête plate</td>
     <td>0.66$</td>
     <td><a href="https://canadabolts.ca/products/metric-machine-screws-phillips-flat-head-stainless-steel-m4?variant=44785627529440">Lien</a></td>
@@ -79,6 +65,20 @@ Pour une explication détaillée de la licence, consultez le fichier <a href="ht
     <td>0.41$</td>
     <td><a href="https://canadabolts.ca/products/metric-socket-head-cap-full-thread-black-oxide-steel-12-9-m4?variant=45728667435232">Lien</a></td>
     <td>4</td>
+  </tr>
+
+  <tr>
+    <td>M2x10 Vis Socket Head</td>
+    <td>0.55$</td>
+    <td><a href="https://canadabolts.ca/products/metric-socket-head-cap-head-cap-full-thread-stainless-steel-m2?variant=44785780588768">Lien</a></td>
+    <td>4</td>
+  </tr>
+
+  <tr>
+    <td>M2x20 Vis Pan Head</td>
+    <td>0.60$</td>
+    <td><a href="https://canadabolts.ca/products/metric-machine-screws-phillips-pan-head-stainless-steel-m2?variant=44790476374240">Lien</a></td>
+    <td>12</td>
   </tr>
 
   <tr>
