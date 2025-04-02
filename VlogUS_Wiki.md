@@ -277,7 +277,7 @@ La figure suivante présente les branchements requis pour faire fonctionner le s
   <ol>
     <li>blablabl</li>
     <li></li>
-    <li></li>
+    <li>lalalallaalalla</li>
     <li></li>
     <li></li>
     <li></li>
