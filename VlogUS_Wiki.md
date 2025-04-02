@@ -270,18 +270,17 @@ Vue 4 - Support à caméra
 
 ## Électrique
 
-La figure suivante présente les branchements requis pour faire fonctionner le système VlogUS. Il est possible d'utiliser des ports GPIO différents sur le Raspberry Pi. Il est aussi nécessaire de calibrer le courant maximal passant dans le contrôleur du moteur pas à pas. Ce dernier est en mesure de supporter 1,2A au maximum, mais cela le fait surchauffer. Puisque le couple maximal n'est pas necéssaire, il est décidé de seulement lui envoyer 0,8A. Afin de le calibrer il faut un multimètre et deux sources de tension, une à 12V et l'autre à 3.3V ou 5V(Dépends de la tension de votre microcontrôleur). Un tournevis, un breadboard et des pinces crocodiles sont aussi necéssaires. 
+La figure suivante présente les branchements requis pour faire fonctionner le système VlogUS. Il est possible d'utiliser des ports GPIO différents sur le Raspberry Pi. Il est aussi nécessaire de calibrer le courant maximal passant dans le contrôleur du moteur pas à pas. Ce dernier est en mesure de supporter 1,2A au maximum, mais cela le fait surchauffer. Puisque le couple maximal n'est pas necéssaire, il est décidé de seulement lui envoyer 0,8A. Afin de le calibrer il faut un multimètre et deux sources de tension, une à 12V et l'autre à 3.3V ou 5V(Dépends de la tension de votre microcontrôleur). Un tournevis, un breadboard et des pinces crocodiles sont aussi necéssaires. Des lunettes de sécurité sont fortement recommandées.
 
 <div style="margin-left: 20px;">
   <h3>Étapes pour calibrer le courant au moteur pas-à-pas :</h3>
   <ol>
     <li>Trouver la valeur de résistance «sense» de votre contrôleur de moteur pas à pas, ceci peut être calculé en mesurant la resistance près du cadran à l'aide d'un multimètre. Dans le cas du A4988 utilisé dans le projet, il s'agissait d'un résistance de 0,05Ω, celle-ci peut varier selon le fabriquant donc important à vérifier.</li>
     <li>Trouver la valeur de Vref à l'aide de l'équation de courant limite. Dans le cas du A4988, l'équation est Imax*8*Rsense = Vref. Le but est de trouver la valeur de Vref correspondante de Imax. Donc quand nous évaluons: (0,8A)*8*(0,05Ω) = 0,32V.</li>
-    <li>Commencez en placant le contrôleur sur le breadboard avec rien de connecté. À l'aide de la source de tension de 12V, branchez la borne positive à pin VMOT du contrôleur et la négative au GND adjacent. Répètez les mêmes étapes avec la source de tension de 3,3V ou 5V en la branchant sur la pin VDD. Soyez sûr de ne pas brancher les pins  </li>
+    <li>Commencez en placant le contrôleur sur le breadboard avec rien de connecté ou allumé. À l'aide de la source de tension de 12V, branchez la borne positive à pin VMOT du contrôleur et la négative au GND adjacent. Répètez les mêmes étapes avec la source de tension de 3,3V ou 5V en la branchant sur la pin VDD. Soyez sûr de ne pas brancher les pins 1A,1B,2A,2B au moteur car ça se peut que la valeur de Vref soit pas correcte et endommage votre moteur. Gardez vos sources de tension éteintes.</li>
+    <li>À l'aide du multimètre, mettez le sur le mode tension et branchez la borne positive sur le cadrant(si votre tournevis est métalique, vous pouvez le brancher directement sur lui) et la borne négative sur un GND. Allumez ensuite vos sources de tension.</li>
+    <li>Avec le tournevis, tournez le cadrant la valeur de Vref voulu. Une fois rendu, fermez vos sources de tension et débranchez vos fils.</li>
     <li></li>
-    <li></li>
-    <li></li>
-    <li>trtegebhuid</li>
   </ol>
 </div>
 
