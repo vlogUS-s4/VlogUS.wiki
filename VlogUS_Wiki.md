@@ -275,7 +275,7 @@ La figure suivante présente les branchements requis pour faire fonctionner le s
 <div style="margin-left: 20px;">
   <h3>Étapes pour réduire le courant au moteur pas-à-pas :</h3>
   <ol>
-    <li></li>
+    <li>blablabl</li>
     <li></li>
     <li></li>
     <li></li>
