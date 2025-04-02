@@ -268,6 +268,20 @@ Vue 4 - Support à caméra
   <img src="https://github.com/vlogUS-s4/VlogUS/blob/80b49ce7ee0293fb9efde2df5e68a6883bb53059/Images/Exploded_View_top.png" alt="Description" width="500">
 </p>
 
+## Électrique
+
+<p align="center">
+  <img src="https://github.com/vlogUS-s4/VlogUS/blob/fee794c3f0240d46c1917d0977c780ab42315f6b/Images/KiCad_schematics.png" alt="Description" width="500">
+</p>
+
+<p align="center">
+  <img src="https://github.com/vlogUS-s4/VlogUS/blob/fee794c3f0240d46c1917d0977c780ab42315f6b/Images/schema_elec.png" alt="Description" width="500">
+</p>
+
+
+## Informatique
+
+
 # Améliorations proposées pour VlogUS
 
 ## Côté mécanique
