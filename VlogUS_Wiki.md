@@ -277,7 +277,7 @@ La figure suivante présente les branchements requis pour faire fonctionner le s
   <ol>
     <li>Trouver la valeur de résistance «sense» de votre contrôleur de moteur pas à pas, ceci peut être calculé en mesurant la resistance près du cadran à l'aide d'un multimètre. Dans le cas du A4988 utilisé dans le projet, il s'agissait d'un résistance de 0,05Ω, celle-ci peut varier selon le fabriquant donc important à vérifier.</li>
     <li>Trouver la valeur de Vref à l'aide de l'équation de courant limite. Dans le cas du A4988, l'équation est Imax*8*Rsense = Vref. Le but est de trouver la valeur de Vref correspondante de Imax. Donc quand nous évaluons: (0,8A)*8*(0,05Ω) = 0,32V.</li>
-    <li>Commencez en placant le contrôleur sur le breadboard avec rien de connecté. À l'aide de la source de tension de 12V, branchez la borne positive à pin VMOT du contrôleur et la négative au GND adjacent. Répètez les mêmes étapes avec la source de tension de 3,3V ou 5V. </li>
+    <li>Commencez en placant le contrôleur sur le breadboard avec rien de connecté. À l'aide de la source de tension de 12V, branchez la borne positive à pin VMOT du contrôleur et la négative au GND adjacent. Répètez les mêmes étapes avec la source de tension de 3,3V ou 5V en la branchant sur la pin VDD. Soyez sûr de ne pas brancher les pins  </li>
     <li></li>
     <li></li>
     <li></li>
