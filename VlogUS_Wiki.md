@@ -295,6 +295,16 @@ La figure suivante présente les branchements requis pour faire fonctionner le s
 
 
 ## Informatique
+Du côté informatique, les programmes fonctionnent fonctionnent su VSCode V1.98.2. Nous avions fait une mise-à-jour, mais la version suivante était instable. PlatformIO permet de programmer le OpenRB, donc les moteurs.
+
+<div style="margin-left: 20px;">
+  <h3>Installer VSCode et PlatformIO sur le RaspberryPi :</h3>
+  <ol>
+    <li>Écrire « sudo apt update » dans le terminal</li>
+    <li>Écrire « sudo apt install code » dans le terminal</li>
+    <li>Dans l'onglet « Extensions », rechercher « PlatformIO » et l'installer </li>
+  </ol>
+</div>
 
 
 # Améliorations proposées pour VlogUS
