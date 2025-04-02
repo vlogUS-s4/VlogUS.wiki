@@ -275,11 +275,11 @@ La figure suivante présente les branchements requis pour faire fonctionner le s
 <div style="margin-left: 20px;">
   <h3>Étapes pour calibrer le courant au moteur pas-à-pas :</h3>
   <ol>
-    <li>Trouver la valeur de résistance «sense» de votre contrôleur de moteur pas à pas, ceci peut être calculé en mesurant la resistance près du cadran à l'aide d'un multimètre. Dans le cas du A4988 utilisé dans le projet, il s'agissait d'un résistance de 0,05Ω, celle-ci peut varier selon le fabriquant donc important à vérifier.</li>
-    <li>Trouver la valeur de Vref à l'aide de l'équation de courant limite. Dans le cas du A4988, l'équation est Imax*8*Rsense = Vref. Le but est de trouver la valeur de Vref correspondante de Imax. Donc quand nous évaluons: (0,8A)*8*(0,05Ω) = 0,32V.</li>
-    <li>Commencez en placant le contrôleur sur le breadboard avec rien de connecté ou allumé. À l'aide de la source de tension de 12V, branchez la borne positive à pin VMOT du contrôleur et la négative au GND adjacent. Répètez les mêmes étapes avec la source de tension de 3,3V ou 5V en la branchant sur la pin VDD. Soyez sûr de ne pas brancher les pins 1A,1B,2A,2B au moteur car ça se peut que la valeur de Vref soit pas correcte et endommage votre moteur. Gardez vos sources de tension éteintes.</li>
+    <li>Trouvez la valeur de la résistance de détection(Rsense) de votre contrôleur de moteur pas à pas. Celle-ci peut être déterminée en mesurant la résistance près du cadran à l'aide d'un multimètre. Dans le cas du A4988 utilisé dans ce projet, la résistance mesurée était de 0,05 Ω. Cependant, cette valeur peut varier selon le fabricant, il est donc important de la vérifier.</li>
+    <li>Trouver la valeur de Vref à l'aide de l'équation de courant limite. Dans le cas du A4988, l'équation est Imax*8*Rsense = Vref. L'objectif est de déterminer la valeur de Vref correspondant à Imax. Donc quand nous évaluons: (0,8A)*8*(0,05Ω) = 0,32V.</li>
+    <li>Commencez par installer le contrôleur sur la breadboard sans rien connecter ni allumer. Branchez ensuite la borne positive d'une source de tension de 12V à la pin VMOT du contrôleur et la borne négative au GND adjacent. Répétez l’opération avec une source de tension de 3,3V ou 5V en la connectant à la pin VDD. Assurez-vous de ne pas brancher les pins 1A, 1B, 2A et 2B au moteur, car la valeur de Vref pourrait être fausse et risque d’endommager le moteur. Gardez vos sources de tension éteintes.</li>
     <li>À l'aide du multimètre, mettez le sur le mode tension et branchez la borne positive sur le cadrant(si votre tournevis est métalique, vous pouvez le brancher directement sur lui) et la borne négative sur un GND. Allumez ensuite vos sources de tension.</li>
-    <li>Avec le tournevis, tournez le cadrant la valeur de Vref voulu. Une fois rendu, fermez vos sources de tension et débranchez vos fils.</li>
+    <li>Avec le tournevis, tournez le cadrant tranquillement la valeur de Vref voulu. Une fois rendu, fermez vos sources de tension et débranchez vos fils après.</li>
     <li></li>
   </ol>
 </div>
