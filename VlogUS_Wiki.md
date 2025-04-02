@@ -270,6 +270,21 @@ Vue 4 - Support à caméra
 
 ## Électrique
 
+La figure suivante présente les branchements requis pour faire fonctionner le système VlogUS. Il est possible d'utiliser des ports GPIO différents sur le Raspberry Pi. Il est aussi nécessaire de calibrer le courant maximal passant dans le contrôleur du moteur pas à pas. Ce dernier est en mesure de supporter 1,2A au maximum, mais cela le fait surchauffer. Ainsi, il est décidé de seulement lui envoyer 0,8A.
+
+<div style="margin-left: 20px;">
+  <h3>Étapes pour réduire le courant au moteur pas-à-pas :</h3>
+  <ol>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+  </ol>
+</div>
+
 <p align="center">
   <img src="https://github.com/vlogUS-s4/VlogUS/blob/fee794c3f0240d46c1917d0977c780ab42315f6b/Images/KiCad_schematics.png" alt="Description" width="500">
 </p>
