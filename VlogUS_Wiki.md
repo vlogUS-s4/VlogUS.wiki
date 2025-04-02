@@ -275,8 +275,9 @@ La figure suivante présente les branchements requis pour faire fonctionner le s
 <div style="margin-left: 20px;">
   <h3>Étapes pour calibrer le courant au moteur pas-à-pas :</h3>
   <ol>
-    <li>Trouver la valeur de résistance «sense» de votre driver de stepper, ceci peut être calculé en mesurant la resistance près du cadran à l'aide d'un multimètre. Dans le cas du A4988 utilisé dans le projet, il s'agissait d'un résistance de 0.05Ω, celle-ci peut varier selon le fabriquant donc important à vérifier.</li>
-    <li>Trouver la valeur de V_ref à l'aide de l'équation de courant limite. Dans le cas du A4988, l'équation est I_max = V_ref/8*R_sense. Le but est de trouver la valeur de V_ref correspondante de I_max. Donc (0.8A)*8*(0.05Ω) = 0.32V.</li>
+    <li>Trouver la valeur de résistance «sense» de votre driver de stepper, ceci peut être calculé en mesurant la resistance près du cadran à l'aide d'un multimètre. Dans le cas du A4988 utilisé dans le projet, il s'agissait d'un résistance de 0,05Ω, celle-ci peut varier selon le fabriquant donc important à vérifier.</li>
+    <li>Trouver la valeur de Vref à l'aide de l'équation de courant limite. Dans le cas du A4988, l'équation est
+ I_max = Vref/8*Rsense. Le but est de trouver la valeur de Vref correspondante de Imax. Donc (0,8A)*8*(0,05Ω) = 0,32V.</li>
     <li></li>
     <li></li>
     <li></li>
