@@ -164,12 +164,6 @@ Les pièces suivantes sont imprimées en 3D afin de minimiser la masse du robot.
   </tr>
 
   <tr>
-    <td>Plaque arrière du support de caméra</td>
-    <td><a href="https://github.com/vlogUS-s4/VlogUS/blob/6931332fda4a6c505643b6eea43d4c3afb28ba90/CAD/CAM%20-%20BackPlate.step">Lien</a></td>
-    <td>1</td>
-  </tr>
-
-  <tr>
     <td>Plaque avant du support de caméra</td>
     <td><a href="https://github.com/vlogUS-s4/VlogUS/blob/6931332fda4a6c505643b6eea43d4c3afb28ba90/CAD/CAM%20-%20FrontPlate.step">Lien</a></td>
     <td>1</td>
@@ -188,14 +182,26 @@ Les pièces suivantes sont imprimées en 3D afin de minimiser la masse du robot.
   </tr>
 
   <tr>
-    <td>Monture pour celullaire</td>
-    <td><a href="https://github.com/vlogUS-s4/VlogUS/blob/6931332fda4a6c505643b6eea43d4c3afb28ba90/CAD/CAM%20-%20CellMount.step">Lien</a></td>
+    <td>Monture pour cellulaire</td>
+    <td><a href="https://github.com/vlogUS-s4/VlogUS/blob/6c7ffb729de210b8ef8cc8d75aaa362c8650ec54/CAD/CAM%20-%20CellMount.step">Lien</a></td>
     <td>1</td>
   </tr>
 
   <tr>
-    <td>Monture pour celullaire</td>
-    <td><a href="https://github.com/vlogUS-s4/VlogUS/blob/6931332fda4a6c505643b6eea43d4c3afb28ba90/CAD/CAM%20-%20CellMount.step">Lien</a></td>
+    <td>Crémaillère pour caméra</td>
+    <td><a href="https://github.com/vlogUS-s4/VlogUS/blob/35c2d078208981297423ec38565d2c551688e408/CAD/CAM%20-%20CREMAILLERE.step">Lien</a></td>
+    <td>1</td>
+  </tr>
+
+  <tr>
+    <td>Bras droit pour cellulaire</td>
+    <td><a href="https://github.com/vlogUS-s4/VlogUS/blob/35c2d078208981297423ec38565d2c551688e408/CAD/CAM%20-%20BRASDROIT.step">Lien</a></td>
+    <td>1</td>
+  </tr>
+
+  <tr>
+    <td>Bras gauche pour cellulaire</td>
+    <td><a href="https://github.com/vlogUS-s4/VlogUS/blob/35c2d078208981297423ec38565d2c551688e408/CAD/CAM%20-%20BRASGAUCHE.stepg">Lien</a></td>
     <td>1</td>
   </tr>
 
@@ -212,7 +218,7 @@ Les pièces suivantes sont imprimées en 3D afin de minimiser la masse du robot.
   </tr>
 
   <tr>
-    <td>EOAT</td>
+    <td>Effecteur</td>
     <td><a href="https://github.com/vlogUS-s4/VlogUS/blob/6931332fda4a6c505643b6eea43d4c3afb28ba90/CAD/FRM%20-%20TCP.step">Lien</a></td>
     <td>1</td>
   </tr>
@@ -262,10 +268,10 @@ Les moteurs sont tenus avec 4 vis M2.5x20 aux supports. Les deux trous au bout d
 
 Vue 4 - Support à caméra
 
-*ajouter quand Jp a fini.*
+Le support caméra est imprimé en 3D. Il est maintenu au robot avec 4 vis M4x16. 2 vis M4x16 tiennent mécanisme de sur la monture. Toutes les autres pièces sont tenues par compression. Le moteur pas-à-pas NEMA17 est maintenu sur la base par 4vis M2x10. 
 
 <p align="center">
-  <img src="https://github.com/vlogUS-s4/VlogUS/blob/80b49ce7ee0293fb9efde2df5e68a6883bb53059/Images/Exploded_View_top.png" alt="Description" width="500">
+  <img src="https://github.com/vlogUS-s4/VlogUS/blob/3a1c1e7000e2c32e76ba08c056387e5e21e18d60/Images/Exploded_View_top.png" alt="Description" width="500">
 </p>
 
 ## Électrique
