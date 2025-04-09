@@ -293,6 +293,8 @@ La figure suivante présente les branchements requis pour faire fonctionner le s
   <img src="https://github.com/vlogUS-s4/VlogUS/blob/fee794c3f0240d46c1917d0977c780ab42315f6b/Images/KiCad_schematics.png" alt="Description" width="500">
 </p>
 
+L'image ci-dessous, montre les tensions utilisées pour que le robot fonctionne de manière optimale.
+
 <p align="center">
   <img src="https://github.com/vlogUS-s4/VlogUS/blob/fee794c3f0240d46c1917d0977c780ab42315f6b/Images/schema_elec.png" alt="Description" width="500">
 </p>
