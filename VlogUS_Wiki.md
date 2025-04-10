@@ -325,27 +325,26 @@ Du côté informatique, les programmes fonctionnent fonctionnent su VSCode V1.98
 
   <h3>Créer l'environnement Python :</h3>
   <ol>
-    <li>Écrire « cd /path/Vers/Le/Projet/ » dans le terminal</li>
-    <li>Écrire « python3 -m venv myenv » dans le terminal</li>
-    <li>Écrire « myenv/scripts/Activate.ps1 » dans le terminal</li>
-    <li>Écrire « pip install -r requirements.txt » dans le terminal</li>
-    <li>Modifier la ligne « EXE_PATH = r'\path\Vers\Le\Projet\cinematiqueInverse\build\MyProject.exe' » pour votre chemin vers l'exécutable de C++. 
-    </li>
-    <li>Modifier la ligne pour votre chemin vers les clés SSL. 
-        ssl_context=(
-            r'\path\Vers\Le\Projet\cert.pem',
-            r'\path\Vers\Le\Projet\key.pem'
-    </li>
+    <li>Écrire dans le terminal</li>
 
+```sh  
+  cd /path/Vers/Le/Projet/
+  pip install -r requirements.txt
+```
   </ol>
 
   <h3>Faire fonctionner le code :</h3>
   <ol>
-    <li>Écrire « cd /path/Vers/Le/Projet/ » dans le terminal</li>
-    <li>Écrire « source myenv/bin/activate » dans le terminal</li>
-    <li>Écrire « python3 app.py » dans le terminal</li>
-    <li>Un URL devrait apparaître dans le terminal. Ex: https://192.168.0.20</li>
-    <li>Entrer l'URL dans un navigateur sur votre appareil mobile. Ex: https://192.168.0.20</li>
+<li>Écrire dans le terminal</li>
+
+```sh  
+  cd /path/Vers/Le/Projet/
+  source myenv/bin/activate
+  python3 app.py
+```
+
+<li>Un URL devrait apparaître dans le terminal. Ex: https://192.168.0.20</li>
+<li>Entrer l'URL dans un navigateur sur votre appareil mobile. Ex: https://192.168.0.20</li>
   </ol>
 </div>
 
