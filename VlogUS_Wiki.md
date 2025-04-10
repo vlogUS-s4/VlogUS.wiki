@@ -304,18 +304,28 @@ L'image ci-dessous, montre les tensions utilisées pour que le robot fonctionne 
 Du côté informatique, les programmes fonctionnent fonctionnent su VSCode V1.98.2. Nous avions fait une mise-à-jour, mais la version suivante était instable. PlatformIO permet de programmer le OpenRB, donc les moteurs.
 
 <div style="margin-left: 20px;">
-  <h3>Installer VSCode et PlatformIO sur le RaspberryPi :</h3>
+  <h3>Installer l'extension PlatformIO dans VSCode :</h3>
   <ol>
-    <li>Écrire « sudo apt update » dans le terminal</li>
-    <li>Écrire « sudo apt install code » dans le terminal</li>
     <li>Dans l'onglet « Extensions », rechercher « PlatformIO » et l'installer </li>
   </ol>
 
-  <h3>Faire fonctionner le code</h3>
+  <h3>Téléverser le code dans le OpenRB :</h3>
   <ol>
-    <li>Écrire « cd /pathVersLeDossierDuProjet/ » dans le terminal</li>
+    <li>Dans l'onglet « Extensions », rechercher « PlatformIO » et l'installer </li>
+  </ol>
+
+  <h3>Créer l'environnement Python :</h3>
+  <ol>
+    <li>Écrire « cd /path/Vers/Le/Projet/ » dans le terminal</li>
+    <li>Écrire « python3 -m venv myenv » dans le terminal</li>
+  </ol>
+
+  <h3>Faire fonctionner le code :</h3>
+  <ol>
+    <li>Écrire « cd /path/Vers/Le/Projet/ » dans le terminal</li>
     <li>Écrire « python3 app.py » dans le terminal</li>
     <li>Un URL devrait apparaître dans le terminal. Ex: https://192.168.0.20</li>
+    <li>Entrer l'URL dans un navigateur sur votre appareil mobile. Ex: https://192.168.0.20</li>
   </ol>
 </div>
 
