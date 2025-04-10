@@ -304,10 +304,6 @@ L'image ci-dessous, montre les tensions utilisées pour que le robot fonctionne 
 Du côté informatique, les programmes fonctionnent fonctionnent su VSCode V1.98.2. Nous avions fait une mise-à-jour, mais la version suivante était instable. PlatformIO permet de programmer le OpenRB, donc les moteurs.
 
 <div style="margin-left: 20px;">
-  <h3>Installer l'extension PlatformIO dans VSCode :</h3>
-  <ol>
-    <li>Dans l'onglet « Extensions », rechercher « PlatformIO » et l'installer </li>
-  </ol>
 
   <h3>Téléverser le code dans le OpenRB :</h3>
   <ol>
