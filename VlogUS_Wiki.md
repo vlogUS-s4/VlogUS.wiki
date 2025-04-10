@@ -319,6 +319,10 @@ Du côté informatique, les programmes fonctionnent fonctionnent su VSCode V1.98
 '''
     Écrire « cd /path/Vers/Le/Projet/ » dans le terminal
 '''
+
+~ ~ ~
+Box made with Triple Tildes (remove the spaces between the tildes to make this work)
+~ ~ ~
     <li>Écrire « python3 -m venv myenv » dans le terminal</li>
 
   </ol>
