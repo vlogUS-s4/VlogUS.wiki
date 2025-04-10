@@ -312,24 +312,23 @@ Du côté informatique, les programmes fonctionnent fonctionnent su VSCode V1.98
   <h3>Téléverser le code dans le OpenRB :</h3>
   <ol>
     <li>Dans l'onglet « Extensions », rechercher « PlatformIO » et l'installer </li>
+    <li>Ouvrir le dossier /path/Vers/Le/Projet/<i>VlogUS/OpenRB</i> </li>
   </ol>
 
   <h3>Créer l'environnement Python :</h3>
   <ol>
-'''
-    Écrire « cd /path/Vers/Le/Projet/ » dans le terminal
-'''
-
-~ ~ ~
-Box made with Triple Tildes (remove the spaces between the tildes to make this work)
-~ ~ ~
+    <li>Écrire « cd /path/Vers/Le/Projet/ » dans le terminal</li>
     <li>Écrire « python3 -m venv myenv » dans le terminal</li>
+    <li>Écrire « source myenv/bin/activate » dans le terminal</li>
+    <li>Écrire « pip install -r requirements.txt » dans le terminal</li>
+
 
   </ol>
 
   <h3>Faire fonctionner le code :</h3>
   <ol>
     <li>Écrire « cd /path/Vers/Le/Projet/ » dans le terminal</li>
+    <li>Écrire « source myenv/bin/activate » dans le terminal</li>
     <li>Écrire « python3 app.py » dans le terminal</li>
     <li>Un URL devrait apparaître dans le terminal. Ex: https://192.168.0.20</li>
     <li>Entrer l'URL dans un navigateur sur votre appareil mobile. Ex: https://192.168.0.20</li>
