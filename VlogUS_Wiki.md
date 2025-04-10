@@ -316,8 +316,11 @@ Du côté informatique, les programmes fonctionnent fonctionnent su VSCode V1.98
 
   <h3>Créer l'environnement Python :</h3>
   <ol>
-    <li>Écrire « cd /path/Vers/Le/Projet/ » dans le terminal</li>
+'''
+    Écrire « cd /path/Vers/Le/Projet/ » dans le terminal
+'''
     <li>Écrire « python3 -m venv myenv » dans le terminal</li>
+
   </ol>
 
   <h3>Faire fonctionner le code :</h3>
