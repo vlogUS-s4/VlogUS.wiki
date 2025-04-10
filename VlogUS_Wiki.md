@@ -312,7 +312,7 @@ Du côté informatique, les programmes fonctionnent fonctionnent su VSCode V1.98
   <h3>Téléverser le code dans le OpenRB :</h3>
   <ol>
     <li>Dans l'onglet « Extensions », rechercher « PlatformIO » et l'installer </li>
-    <li>Ouvrir le dossier /path/Vers/Le/Projet/<i>VlogUS/OpenRB</i> </li>
+    <li>Ouvrir le dossier /path/Vers/Le/Projet/<b>VlogUS/OpenRB</b> </li>
   </ol>
 
   <h3>Créer l'environnement Python :</h3>
