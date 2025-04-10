@@ -315,14 +315,27 @@ Du côté informatique, les programmes fonctionnent fonctionnent su VSCode V1.98
     <li>Ouvrir le dossier /path/Vers/Le/Projet/<b>VlogUS/OpenRB</b> </li>
   </ol>
 
+
+
+  <h3>Créer l'exécutable à partir du C++ :</h3>
+  <ol>
+    <li>Dans l'onglet « Extensions », rechercher « CMake Tools » et l'installer </li>
+    <li>Cliquer sur le bouton Build</li>
+  </ol>
+
   <h3>Créer l'environnement Python :</h3>
   <ol>
     <li>Écrire « cd /path/Vers/Le/Projet/ » dans le terminal</li>
     <li>Écrire « python3 -m venv myenv » dans le terminal</li>
-    <li>Écrire « source myenv/bin/activate » dans le terminal</li>
+    <li>Écrire « myenv/scripts/Activate.ps1 » dans le terminal</li>
     <li>Écrire « pip install -r requirements.txt » dans le terminal</li>
-
-
+    <li>Modifier la ligne « EXE_PATH = r'C:\Users\mccab\Desktop\gitProjet\VlogUS\cinematiqueInverse\build\MyProject.exe' » pour votre chemin vers l'exécutable de C++. 
+    </li>
+    <li>Modifier la ligne pour votre chemin vers les clés SSL. 
+        ssl_context=(
+            r'C:\Users\mccab\Desktop\gitProjet\VlogUS\cert.pem',
+            r'C:\Users\mccab\Desktop\gitProjet\VlogUS\key.pem'
+    </li>
   </ol>
 
   <h3>Faire fonctionner le code :</h3>
