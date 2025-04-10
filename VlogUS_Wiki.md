@@ -310,6 +310,13 @@ Du côté informatique, les programmes fonctionnent fonctionnent su VSCode V1.98
     <li>Écrire « sudo apt install code » dans le terminal</li>
     <li>Dans l'onglet « Extensions », rechercher « PlatformIO » et l'installer </li>
   </ol>
+
+  <h3>Faire fonctionner le code</h3>
+  <ol>
+    <li>Écrire « cd /pathVersLeDossierDuProjet/ » dans le terminal</li>
+    <li>Écrire « python3 app.py » dans le terminal</li>
+    <li>Un URL devrait apparaître dans le terminal. Ex: https://192.168.0.20</li>
+  </ol>
 </div>
 
 
